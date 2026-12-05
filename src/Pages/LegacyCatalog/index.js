@@ -25,7 +25,7 @@ import "./style.css";
 import TopImage from "../../img/slon-large.png";
 
 const CSV_URL =
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRi6d5P12AvwsVh5EjWHZbX5Hyu5tXco2aECP8SXoCEiTMHaV3Lc_gb9XtXYFwJekd3nGdbKUrFVbNg/pub?output=csv";
+  "https://docs.google.com/spreadsheets/d/e/2PACX-1vSZgv5Ezpc1G70WbCcc_9LlbqamF267QLYRjKHXlPK2wSj30GIqBaQam3y-sXcl9UgRe_ZBqaUgZ1dW/pub?output=csv";
 
 function LegacyCatalog() {
 

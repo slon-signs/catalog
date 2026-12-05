@@ -1,7 +1,8 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL:'https://moonsigns-backend-0fa96cd0f5d0.herokuapp.com/v1/ms-app/'
+    // Unused leftover from the Moon Signs project - external server link removed 2026-12-05.
+  baseURL:''
 });
 
 export default api;

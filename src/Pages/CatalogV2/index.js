@@ -7,13 +7,13 @@ import "./style.css";
 
 // ✅ IMPORTANT: Put your published CSV links here (3 tabs)
 const CSV_MAIN =
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vRi6d5P12AvwsVh5EjWHZbX5Hyu5tXco2aECP8SXoCEiTMHaV3Lc_gb9XtXYFwJekd3nGdbKUrFVbNg/pub?gid=0&single=true&output=csv";
+    "https://docs.google.com/spreadsheets/d/e/2PACX-1vSZgv5Ezpc1G70WbCcc_9LlbqamF267QLYRjKHXlPK2wSj30GIqBaQam3y-sXcl9UgRe_ZBqaUgZ1dW/pub?gid=0&single=true&output=csv";
 
 const CSV_NEW_CATEGORIES =
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vRi6d5P12AvwsVh5EjWHZbX5Hyu5tXco2aECP8SXoCEiTMHaV3Lc_gb9XtXYFwJekd3nGdbKUrFVbNg/pub?gid=2078815382&single=true&output=csv";
+    "https://docs.google.com/spreadsheets/d/e/2PACX-1vSZgv5Ezpc1G70WbCcc_9LlbqamF267QLYRjKHXlPK2wSj30GIqBaQam3y-sXcl9UgRe_ZBqaUgZ1dW/pub?gid=2078815382&single=true&output=csv";
 
 const CSV_NEW_PRODUCTS =
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vRi6d5P12AvwsVh5EjWHZbX5Hyu5tXco2aECP8SXoCEiTMHaV3Lc_gb9XtXYFwJekd3nGdbKUrFVbNg/pub?gid=743236726&single=true&output=csv";
+    "https://docs.google.com/spreadsheets/d/e/2PACX-1vSZgv5Ezpc1G70WbCcc_9LlbqamF267QLYRjKHXlPK2wSj30GIqBaQam3y-sXcl9UgRe_ZBqaUgZ1dW/pub?gid=743236726&single=true&output=csv";
 const normalizeKey = (k) => String(k || "").trim().toLowerCase();
 const clean = (v) => String(v || "").trim();
 

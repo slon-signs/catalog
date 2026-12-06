@@ -25,7 +25,7 @@ import "./style.css";
 import TopImage from "../../img/slon-large.png";
 
 const CSV_URL =
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vSZgv5Ezpc1G70WbCcc_9LlbqamF267QLYRjKHXlPK2wSj30GIqBaQam3y-sXcl9UgRe_ZBqaUgZ1dW/pub?output=csv";
+  "https://slon-signs.github.io/catalog/data/products.csv";
 
 function LegacyCatalog() {
 
@@ -371,11 +371,6 @@ function LegacyCatalog() {
                       {openSpecs.includes(item["Product Code"]) && (
                         <div className="specContent">
                           {/* <p><strong>Description:</strong> {item.Description}</p> */}
-                          <p><strong>Materials:</strong> {item.Materials}</p>
-                          {/* <p><strong>Finishing:</strong> {item.Finishing}</p> */}
-                          <p><strong>Machines:</strong> {item.Machines}</p>
-                          <p><strong>SFQ:</strong> {item.QuoteSpecs}</p>
-                          <p><strong>Notes:</strong> {item.Notes}</p>
                         </div>
                       )}
 
